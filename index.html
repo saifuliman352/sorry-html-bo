@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minta maap yer ;-;</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Roboto, Arial, sans-serif;
+        }
+
+        body {
+            min-height: 100vh;
+            background: linear-gradient(135deg, #ffecd2, #fcb69f);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        .kotak {
+            background: white;
+            padding: 35px 25px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+            text-align: center;
+            max-width: 520px;
+            width: 100%;
+        }
+
+        .gambar-kucing {
+            width: 180px;
+            height: auto;
+            margin-bottom: 20px;
+            border-radius: 15px;
+        }
+
+        h1 {
+            color: #333;
+            font-size: 26px;
+            margin-bottom: 15px;
+            font-weight: 700;
+        }
+
+        p {
+            color: #444;
+            font-size: 16px;
+            line-height: 1.8;
+            margin-bottom: 30px;
+            text-align: left;
+            font-weight: 500;
+        }
+
+        .tempat-butang {
+            display: flex;
+            gap: 25px;
+            justify-content: center;
+            flex-wrap: wrap;
+            position: relative;
+            min-height: 70px;
+            margin-top: 10px;
+        }
+
+        button {
+            padding: 14px 32px;
+            font-size: 19px;
+            font-weight: 600;
+            border: none;
+            border-radius: 12px;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+
+        #btnYes {
+            background: #ff6b81;
+            color: white;
+        }
+
+        #btnYes:hover {
+            background: #ff4757;
+            transform: scale(1.05);
+        }
+
+        #btnNo {
+            background: #747d8c;
+            color: white;
+            position: relative;
+        }
+
+        .mesej-terima {
+            margin-top: 25px;
+            font-size: 22px;
+            color: #2ed573;
+            font-weight: 700;
+            display: none;
+            line-height: 1.6;
+        }
+    </style>
+</head>
+<body>
+    <div class="kotak">
+        <img src="https://media.giphy.com/media/JIX9t2j0ZTN9S/giphy.gif" alt="Kucing sedih minta maaf" class="gambar-kucing">
+        
+        <h1>Minta maap yer ;-;</h1>
+        
+        <p>Hello... ekceli mi write dis kuz mi wan tu sei sori bout last night... bekoz when mi send yu " macam kene perli " mi ting yu marah et mi sebab yu ignoring mi det taim n dunno go wer mebi yu selip... sooo i decided tu sei sori wit a different ways n delete det chat.... yk... mi duing dis 1h20m... urh... soooo yu fogif mi ur no.... ;-;</p>
+
+        <div class="tempat-butang">
+            <button id="btnYes">Fineee</button>
+            <button id="btnNo">NO!!</button>
+        </div>
+
+        <div class="mesej-terima" id="mesej">TENGKIU SO MUCH, I KNOW YU WIL FOGIF MI ;-; hehe...</div>
+    </div>
+
+    <script>
+        const btnYes = document.getElementById('btnYes');
+        const btnNo = document.getElementById('btnNo');
+        const mesej = document.getElementById('mesej');
+        let saizNo = 1;
+
+        btnYes.addEventListener('click', () => {
+            btnYes.style.display = 'none';
+            btnNo.style.display = 'none';
+            mesej.style.display = 'block';
+        });
+
+        function gerakButangNo() {
+            saizNo += 0.18;
+            const jarakX = Math.random() * 220 - 110;
+            const jarakY = Math.random() * 180 - 90;
+            btnNo.style.transform = `scale(${saizNo}) translate(${jarakX}px, ${jarakY}px)`;
+        }
+
+        btnNo.addEventListener('mouseover', gerakButangNo);
+        btnNo.addEventListener('click', gerakButangNo);
+        btnNo.addEventListener('touchstart', gerakButangNo);
+    </script>
+</body>
+</html>
